@@ -1,0 +1,8 @@
+name: Native semver control
+on: workflow_dispatch
+
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: google-github-actions/run-gemini-cli@v0.1.6
